@@ -49,14 +49,6 @@ export default function Footer() {
             >
               {personalInfo.email}
             </a>
-            <a
-              href={personalInfo.resumeUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="block text-sm t-secondary hover:text-emerald-500 transition-colors"
-            >
-              Resume
-            </a>
           </div>
           <div className="space-y-3 border-l b-muted pl-10">
             <a

@@ -43,14 +43,6 @@ export default function Contact() {
               {s.label}
             </a>
           ))}
-          <a
-            href={personalInfo.resumeUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="hover:text-emerald-700 dark:hover:text-emerald-400 transition-colors underline underline-offset-4 decoration-current/20 hover:decoration-emerald-500/40"
-          >
-            Resume
-          </a>
         </div>
 
         <div className="mt-6">
